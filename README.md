@@ -39,6 +39,6 @@
 
 
 ## **Connect**  
-🌐 [Portfolio](https://6sceed.github.io/cgwe)
+🌐 [Portfolio](https://cedrickgarcia.rf.gd/)
 
 <img src="https://raw.githubusercontent.com/AnderMendoza/AnderMendoza/main/assets/line-neon.gif" width="100%"/>
